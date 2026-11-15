@@ -1,6 +1,6 @@
 ## Javascript flightsim with added audio out for xy oscilloscope
 
-# See: https://github.com/petersieg/js_xyzzy_flightsim
+### See: https://github.com/petersieg/js_xyzzy_flightsim
 
 jsFlightSim was inspired by Carl Banks' 1998 IOCCC entry https://blog.aerojockey.com/post/iocccsim
 
