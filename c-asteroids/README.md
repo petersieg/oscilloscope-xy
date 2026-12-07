@@ -1,20 +1,3 @@
-# Several apps for oscilloscope xy mode display
-
-### There is now a lot more for xy oscilloscope created by ChatGPT in javascript
-
-clock2 - Clock Display
-
-function-generator - as name implies - two channel
-
-lissajous - generate such figures
-
-lunar-lander - guess what ;-)
-
-tennis42 - the historic tennis for two game - pure javascript and simulation of avr project
-
-3d-wireframe - show wireframe figures
-
-
 # Oscilloscope-asteroids
 
 forked from joemck/oscilloscope-asteroids
