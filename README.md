@@ -10,6 +10,8 @@ lissajous - generate such figures
 
 lunar-lander - guess what ;-)
 
+flightsim - the famous OCCC banks flightsim in Javascript with audio out for xy oscilloskope
+
 tennis42 - the historic tennis for two game - pure javascript and simulation of avr project
 
 3d-wireframe - show wireframe figures
