@@ -1,0 +1,75 @@
+# Fortsetzung des Projekts: MP4 → XY-Oszilloskop
+
+Ich möchte ein bestehendes JavaScript/Web-App-Projekt weiterentwickeln.
+
+## Projektziel
+
+Eine lokale Browser-Anwendung soll eine komplette MP4-Videodatei einlesen, die Konturen aller Videoframes erkennen und diese als Stereo-Audiosignal für ein XY-Oszilloskop ausgeben.
+
+Audiokanäle:
+- Links = X
+- Rechts = Y
+
+Die komplette Videodauer muss verarbeitet werden, nicht nur einzelne Bilder oder die ersten 15 Sekunden.
+
+## Technische Grundlage
+
+- HTML5, CSS und JavaScript
+- HTML5 Video und Canvas
+- Sobel-Kantenerkennung
+- Web Audio API
+- Stereo-WAV, 16-Bit-PCM
+- 44,1 oder 48 kHz
+- Lokale Verarbeitung ohne Server
+
+## Bereits getroffene Entscheidungen
+
+1. Vollständige Verarbeitung des Videos vom Anfang bis zum Ende.
+2. Hybrid-Konturerkennung:
+   - Größere zusammenhängende Konturen als Vektorpfade.
+   - Kleine Details ergänzend rasterorientiert.
+3. Drehung in 0°, 90°, 180° und 270°.
+4. Horizontale und vertikale Spiegelung.
+5. Einstellbare Kantenschwelle, Helligkeit, Glättung und Konturverstärkung.
+6. Einstellbare Analyse-FPS und Bildauflösung.
+7. Fortschrittsanzeige und Abbruchmöglichkeit.
+8. Stereo-WAV-Export.
+9. Vorschau des Originalbildes, der Kanten und des XY-Pfades.
+
+## Aktueller Entwicklungsstand
+
+Die neueste Datei heißt:
+
+mp4_xy_scope_hybrid.html
+
+Download der bisherigen Version:
+[sandbox:/mnt/data/mp4_xy_scope_hybrid.html](sandbox:/mnt/data/mp4_xy_scope_hybrid.html)
+
+Die Datei wurde erstellt, aber noch nicht mit einer konkreten MP4-Datei vollständig getestet.
+
+## Bekannte technische Einschränkungen
+
+- Die aktuelle Konturverfolgung ist noch eine Näherung.
+- Zwischen getrennten Konturen können sichtbare Verbindungslinien entstehen.
+- Es gibt noch keinen echten Z-/Blanking-Kanal.
+- Lange Videos können hohe Speicheranforderungen verursachen.
+- Klassisches WAV ist auf knapp 4 GB begrenzt.
+
+## Nächste Aufgaben
+
+1. Bestehende Version technisch überprüfen und Fehler korrigieren.
+2. Sicherstellen, dass wirklich sämtliche Videoframes verarbeitet werden.
+3. WAV-Länge und Synchronisation überprüfen.
+4. Echte Konturverfolgung mit geschlossenen Pfaden implementieren.
+5. Übergangswege zwischen getrennten Konturen optimieren.
+6. Flackerarme Darstellung über aufeinanderfolgende Frames verbessern.
+7. Speicheroptimierung für lange Videos.
+8. Oszilloskopbildqualität optimieren.
+
+## Besonders wichtig
+
+Bitte nicht einfach eine neue vereinfachte Bild-zu-Audio-Anwendung erstellen.
+
+Die bestehende Anwendung soll gezielt weiterentwickelt werden. Das Hauptziel ist eine möglichst originalgetreue, saubere und flackerarme Darstellung eines vollständigen Videos auf einem XY-Oszilloskop.
+
+Beginne mit einer technischen Prüfung der vorhandenen Hybrid-V2-Implementierung und entwickle anschließend die nächste verbesserte Version.
