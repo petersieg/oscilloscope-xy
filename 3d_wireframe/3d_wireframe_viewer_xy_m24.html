@@ -1006,7 +1006,9 @@ function createRadioTelescopePlaque() {
   const radius = 0.78;
   const depth = 0.30;
   const pointOnDish = (a, r=radius) => {
-    const sag = depth * (r/radius) * (r/radius);
+    // Die Schüssel ist konkav: Der Scheitel liegt hinter der Öffnung,
+    // der Rand liegt in der Öffnungsebene. Die Öffnungsrichtung ist +n.
+    const sag = depth * (1 - (r/radius) * (r/radius));
     return [
       center[0] + r*Math.cos(a)*u[0] + r*Math.sin(a)*v[0] - sag*n[0],
       center[1] + r*Math.cos(a)*u[1] + r*Math.sin(a)*v[1] - sag*n[1],
